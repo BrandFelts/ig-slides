@@ -8,3 +8,8 @@
 - 2026-11-29 · How to live your life (folder 2026-12-02-live-your-life)
 - 2026-11-29 · Standards (folder 2026-12-03-standards)
 - 2026-11-29 · Vices (folder 2026-12-04-vices)
+- 2026-12-06 · Confidence framework: Confidence through ability (folder 2026-12-07-ability-not-mindset)
+- 2026-12-06 · Training (folder 2026-12-08-training)
+- 2026-12-06 · Do it for yourself (folder 2026-12-09-do-it-for-yourself)
+- 2026-12-06 · Confidence framework: The 60-day Free Will Challenge (folder 2026-12-10-60-day-challenge)
+- 2026-12-06 · Confidence framework: R.E.A.L (the 4 steps) (folder 2026-12-11-real)
