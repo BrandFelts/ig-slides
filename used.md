@@ -13,3 +13,8 @@
 - 2026-12-06 · Do it for yourself (folder 2026-12-09-do-it-for-yourself)
 - 2026-12-06 · Confidence framework: The 60-day Free Will Challenge (folder 2026-12-10-60-day-challenge)
 - 2026-12-06 · Confidence framework: R.E.A.L (the 4 steps) (folder 2026-12-11-real)
+- 2026-12-13 · Confidence framework: Proof x ability (folder 2026-12-14-proof-x-ability)
+- 2026-12-13 · Confidence framework: Realization (folder 2026-12-15-realization)
+- 2026-12-13 · Confidence framework: True free will (folder 2026-12-16-free-will)
+- 2026-12-13 · Confidence framework: Confidence tools (folder 2026-12-17-confidence-tools)
+- 2026-12-13 · Confidence framework: Hesitancy kills (folder 2026-12-18-hesitancy-kills)
