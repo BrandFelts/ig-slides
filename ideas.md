@@ -137,3 +137,30 @@ From Brand's guide "The Brand Felts Approach to Confidence". Each subsection bel
 - If you really want this, you have to go all in
 
 ## New notes
+
+### From newsletter: Spiking your cortisol, but in a good way
+- I used to be ultra sluggish in the morning, unable to get out of bed, waking up late and being unproductive until I started my current morning routine
+- In the morning, a healthy person has a natural process called a cortisol awakening response, or CAR
+- Your body hits its lowest cortisol levels while you sleep, and rises until you hit peak cortisol and alertness, usually about 30 min after you wake up
+- A healthy CAR boosts morning energy and metabolism, sharpens focus, and anchors your circadian rhythm
+- Ways to support a healthy CAR: sunlight early in the morning, a glass of cold water or cold plunge, and a consistent wakeup time
+- (Overlaps the 4 step morning routine carousel. Don't post in the same week.)
+
+### From newsletter: Doing more before you do better
+- The simplest lever to pull within your life that you aren't is simply just volume
+- You plateau and try to further optimize instead of just doing more
+- The goal should not be to do it totally right the first time, because you won't
+- The best way to get over the learning curve is to simply try more and fail more
+- You have to do more before you do better, because before you gain experience you objectively have no clue what better looks like
+- Creator A: 1 post every few days, higher production quality, scared to try new ideas because he thinks perfection is necessary
+- Creator B: posts minimum multiple times a day, tries new ideas daily, isn't hung up on how any particular video does
+- (Overlaps "The bare minimum is 10 posts a day". Don't post in the same week.)
+
+### From newsletter: Analysis paralysis and inaction
+- I talked to a college student who told me all about his elaborate social media plan and the growth hacks he had learned
+- When I asked to see his account, he hadn't even started one
+- People get so caught up in thinking and planning that they never actually do anything
+- An idiot in motion will beat a genius in standstill every time
+- A try and fail is still more progress than inaction
+- Your problem is that you simply just haven't actually tried to do the thing
+- Strap some nuts on and take action. No more think, just do
