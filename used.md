@@ -18,3 +18,6 @@
 - 2026-12-13 · Confidence framework: True free will (folder 2026-12-16-free-will)
 - 2026-12-13 · Confidence framework: Confidence tools (folder 2026-12-17-confidence-tools)
 - 2026-12-13 · Confidence framework: Hesitancy kills (folder 2026-12-18-hesitancy-kills)
+- 2026-12-19 · Newsletter: Carbs are essential to being a monster (folder 2026-12-21-carbs)
+- 2026-12-19 · Newsletter: The art of unapologizing your life (folder 2026-12-22-unapologize)
+- 2026-12-19 · Newsletter: Your followers aren't following you (folder 2026-12-23-followers)
