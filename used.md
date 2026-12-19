@@ -21,3 +21,5 @@
 - 2026-12-19 · Newsletter: Carbs are essential to being a monster (folder 2026-12-21-carbs)
 - 2026-12-19 · Newsletter: The art of unapologizing your life (folder 2026-12-22-unapologize)
 - 2026-12-19 · Newsletter: Your followers aren't following you (folder 2026-12-23-followers)
+- 2026-12-19 · Newsletter: How to digest 5000+ calories a day (folder 2026-12-24-5000-calories)
+- 2026-12-19 · Newsletter: The bare minimum is 10 posts a day (folder 2026-12-25-10-posts)
