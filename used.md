@@ -23,3 +23,6 @@
 - 2026-12-19 · Newsletter: Your followers aren't following you (folder 2026-12-23-followers)
 - 2026-12-19 · Newsletter: How to digest 5000+ calories a day (folder 2026-12-24-5000-calories)
 - 2026-12-19 · Newsletter: The bare minimum is 10 posts a day (folder 2026-12-25-10-posts)
+- 2026-12-19 · Newsletter: 4 step morning routine (folder 2026-12-26-morning-4-steps)
+- 2026-12-19 · Newsletter: There are 24 hours in a day (folder 2026-12-27-24-hours)
+- 2026-12-19 · Newsletter: Jeff Bezos' 80 year old test (folder 2026-12-28-80-year-test)
