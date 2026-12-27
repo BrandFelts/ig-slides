@@ -26,3 +26,8 @@
 - 2026-12-19 · Newsletter: 4 step morning routine (folder 2026-12-26-morning-4-steps)
 - 2026-12-19 · Newsletter: There are 24 hours in a day (folder 2026-12-27-24-hours)
 - 2026-12-19 · Newsletter: Jeff Bezos' 80 year old test (folder 2026-12-28-80-year-test)
+- 2026-12-27 · Confidence framework: Embarrassment is an optional emotion (folder 2026-12-30-embarrassment-optional)
+- 2026-12-27 · Newsletter: Analysis paralysis and inaction (folder 2026-12-31-analysis-paralysis)
+- 2026-12-27 · Confidence framework: Ability (folder 2027-01-01-ability)
+- 2026-12-27 · Newsletter: Spiking your cortisol, but in a good way (folder 2027-01-04-cortisol)
+- 2026-12-27 · Newsletter: Doing more before you do better (folder 2027-01-05-do-more)
